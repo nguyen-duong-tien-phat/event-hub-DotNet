@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/thumbnail.png" alt="EventHub: web dashboard and mobile app" width="720">
+</p>
+
 # EventHub
 
 [![.NET CI](https://github.com/nguyen-duong-tien-phat/event-hub-DotNet/actions/workflows/dotnet-ci.yml/badge.svg)](https://github.com/nguyen-duong-tien-phat/event-hub-DotNet/actions/workflows/dotnet-ci.yml)
